@@ -1,4 +1,4 @@
-### Copiar repositório do projeto e atualiza-lo.
+### Copiar repositório do projeto e atualiza-lo conforme o repositório.
 
 **_Isto com o ambiente já configurado, se necessário._**
 
